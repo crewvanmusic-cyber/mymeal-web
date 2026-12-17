@@ -1,0 +1,17 @@
+{
+  "name": "MyMeal",
+  "short_name": "MyMeal",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5F2EB",
+  "theme_color": "#234B32",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
